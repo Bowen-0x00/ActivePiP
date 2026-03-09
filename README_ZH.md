@@ -31,7 +31,7 @@ pip install pywin32 uiautomation keyboard
 1. 克隆本仓库并进入项目目录。
 2. 运行 Python 脚本：
    ```bash
-   python main.py
+   python ActivePiP.py
    ```
 3. 将你想要捕获的窗口激活（放在最前）。
 4. 按下全局快捷键 `Ctrl + Shift + P` 即可生成画中画。
